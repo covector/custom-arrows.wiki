@@ -24,4 +24,4 @@ yall ppl shd try using ranger for once it ain't that hard man
 - Extra: Organzing Arrows
 
 ## Development
-- [Adding New Arrow Types](Adding%E2%80%90New%E2%80%90Arrows)
+- [Adding New Arrow Types](Adding-New-Arrows)
