@@ -8,7 +8,6 @@ import org.bukkit.Color;
 import org.bukkit.Location;
 import org.bukkit.entity.Arrow;
 import org.bukkit.entity.Entity;
-import org.bukkit.entity.Player;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.block.BlockFace;
 
@@ -21,13 +20,13 @@ public class ExampleArrow extends CustomArrow {
     public ExampleArrow() {
     }
 
-    public void onHitGround(Player shooter, Arrow arrow, Location location, BlockFace blockFace) {
+    public void onHitGround(LivingEntity shooter, Arrow arrow, Location location, BlockFace blockFace) {
     }
 
-    public void onHitEntity(Player shooter, Arrow arrow, Entity entity) {
+    public void onHitEntity(LivingEntity shooter, Arrow arrow, Entity entity) {
     }
 
-    public double ModifyDamage(Player shooter, Arrow arrow, LivingEntity entity, double damage) {
+    public double ModifyDamage(LivingEntity shooter, Arrow arrow, LivingEntity entity, double damage) {
         return -1;
     }
 
@@ -62,7 +61,7 @@ import org.bukkit.potion.PotionEffectType;
 ...
 
 // Example
-public void onHitGround(Player shooter, Arrow arrow, Location location, BlockFace blockFace) { // give glow effect for 3 seconds to all entities within 3 blocks radius
+public void onHitGround(LivingEntity shooter, Arrow arrow, Location location, BlockFace blockFace) { // give glow effect for 3 seconds to all entities within 3 blocks radius
     for (Entity entity : location.getWorld().getNearbyEntities(location, 3, 3, 3)) { // get all entities within 3 block radius
         if (!(entity instanceof LivingEntity)) { // check if entity is a living entity
             return;
@@ -84,7 +83,7 @@ import org.bukkit.potion.PotionEffectType;
 ...
 
 // Example
-public void onHitEntity(Player shooter, Arrow arrow, Entity entity) { // give hit entity glow effect for 10 seconds
+public void onHitEntity(LivingEntity shooter, Arrow arrow, Entity entity) { // give hit entity glow effect for 10 seconds
     if (!(entity instanceof LivingEntity)) { // check if entity is a living entity
         return;
     }
@@ -100,7 +99,7 @@ In the case of bow with multiple slots, the first arrow returning a non-`-1` val
 
 ```java
 // Example
-public double ModifyDamage(Player shooter, Arrow arrow, LivingEntity entity, double damage) { // deals true damage
+public double ModifyDamage(LivingEntity shooter, Arrow arrow, LivingEntity entity, double damage) { // deals true damage
     entity.setHealth(entity.getHealth() - damage); // true damage
     return 0; // the damage is dealt by setHealth, so set the arrow damage to 0
 }
@@ -142,7 +141,6 @@ import org.bukkit.Color;
 import org.bukkit.entity.Arrow;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
-import org.bukkit.entity.Player;
 import org.bukkit.potion.PotionEffect;
 import org.bukkit.potion.PotionEffectType;
 
@@ -152,7 +150,7 @@ public class PierceAwareExampleArrow extends PierceAwareArrow {
     private static Color color = Color.BLACK;
     private static String name = "Pierce Aware Example Arrow";
 
-    public void onAfterHitAll(Player shooter, Arrow arrow, Entity[] entities) {
+    public void onAfterHitAll(LivingEntity shooter, Arrow arrow, Entity[] entities) {
         int livingEntityCount = 0;
         for (int i = 0; i < entities.length; i++) {  // count the number of living entity hit
             if (entities[i] instanceof LivingEntity) {
@@ -171,7 +169,7 @@ public class PierceAwareExampleArrow extends PierceAwareArrow {
         return color;
     }
 
-    public double ModifyDamage(Player shooter, Arrow arrow, LivingEntity entity, double damage) {
+    public double ModifyDamage(LivingEntity shooter, Arrow arrow, LivingEntity entity, double damage) {
         return -1;
     }
 
@@ -189,7 +187,7 @@ public class PierceAwareExampleArrow extends PierceAwareArrow {
 You can, but is not required to, override the `onHitGround` and `onHitEntity` methods. However, you have to call the super method.
 ```java
 // Example
-public void onHitGround(Player shooter, Arrow arrow, Location location, BlockFace blockFace) {
+public void onHitGround(LivingEntity shooter, Arrow arrow, Location location, BlockFace blockFace) {
     // do something
 
     ...
@@ -197,7 +195,7 @@ public void onHitGround(Player shooter, Arrow arrow, Location location, BlockFac
     super.onHitGround(shooter, arrow, location, blockFace);
 }
 
-public void onHitEntity(Player shooter, Arrow arrow, Entity entity) {
+public void onHitEntity(LivingEntity shooter, Arrow arrow, Entity entity) {
     // do something
 
     ...
