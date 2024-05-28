@@ -7,7 +7,7 @@
 ```
 
 ### Description
-Deals 25% of the entity's current health as damage. Cannot deal more than double its original damage.
+Deals 25% of the entity's current health as damage. Cannot deal more than 2.5x its original damage.
 
 ### Details
 - Not true damage
