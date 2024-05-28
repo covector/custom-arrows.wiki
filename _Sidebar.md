@@ -16,8 +16,8 @@
   - [Wall Laser Arrow](https://github.com/covector/custom-arrows/wiki/Wall-Laser-Arrow)
   - [Lifesteal Arrow](https://github.com/covector/custom-arrows/wiki/Lifesteal-Arrow)
 - Guide
-  - [Obtaining Custom Bow and Arrows]()
-  - [Using Custom Arrows]()
-  - [Extra: Organzing Arrows]()
+  - [Obtaining Custom Bow and Arrows](https://github.com/covector/custom-arrows/wiki/Obtaining-Custom-Bow-and-Arrows)
+  - [Using Custom Arrows](https://github.com/covector/custom-arrows/wiki/Using-Custom-Arrows)
+  - [Extra: Organizing Arrows](https://github.com/covector/custom-arrows/wiki/Organizing-Arrows)
 - Development
   - [Adding New Arrow Types](https://github.com/covector/custom-arrows/wiki/Adding-New-Arrows)
