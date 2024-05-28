@@ -3,7 +3,7 @@ Custom arrows in inventory will be used when firing from a custom bow (or binded
 If there are more custom arrows than the slot of the bow, the order for selecting which custom arrows will be the following:
 1. Main hand
 2. Off hand
-3. Hotbar 0 to 9 (skipping the main hand slot)
+3. Hotbar 1 to 9 (skipping the main hand slot)
 4. Inventory's top row from left to right
 5. Inventory's middle row from left to right
 6. Inventory's bottom row from left to right
