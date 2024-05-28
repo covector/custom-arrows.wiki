@@ -20,8 +20,8 @@ yall ppl shd try using ranger for once it ain't that hard man
 
 ## Mechanisms
 - [Obtaining Custom Bow and Arrows](Obtaining-Custom-Bow-and-Arrows)
-- Using Custom Arrows
-- Extra: Organzing Arrows
+- [Using Custom Arrows](Using-Custom-Arrows)
+- [Extra: Organizing Arrows](Organizing-Arrows)
 
 ## Development
 - [Adding New Arrow Types](Adding-New-Arrows)
