@@ -7,7 +7,7 @@
 ```
 
 ### Description
-Hit entities will shoot out an identical in the direction of where they are looking at.
+Hit entities will shoot out a new identical arrow in the direction of where they are looking at.
 
 ### Details
 - The abilities of the arrow will be carried over, including the framing ability, meaning the ability can be recursively activated.
