@@ -19,7 +19,7 @@ yall ppl shd try using ranger for once it ain't that hard man
 |15|[Lifesteal Arrow](Lifesteal-Arrow)|
 
 ## Mechanisms
-- Obtaining Custom Bow and Arrows
+- [Obtaining Custom Bow and Arrows](Obtaining-Custom-Bow-and-Arrows)
 - Using Custom Arrows
 - Extra: Organzing Arrows
 
